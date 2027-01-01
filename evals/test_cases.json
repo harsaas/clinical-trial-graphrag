@@ -1,0 +1,23 @@
+[
+  {
+    "id": "clarithromycin-simvastatin",
+    "condition": "Non-Small Cell Lung Cancer",
+    "medications": ["Clarithromycin", "Simvastatin"],
+    "reference": "The provided clarithromycin label states that concomitant administration with simvastatin is contraindicated and describes an increased risk of myopathy, including rhabdomyolysis. The available label is not a trial protocol, so trial eligibility cannot be determined from it. A trial protocol and additional patient information are required.",
+    "reference_source": "20231102_b98b02bb-2609-49a0-b29f-e5911aa0cbc1.pdf, section 4.5, chunk 45"
+  },
+  {
+    "id": "clarithromycin-lovastatin",
+    "condition": "Non-Small Cell Lung Cancer",
+    "medications": ["Clarithromycin", "Lovastatin"],
+    "reference": "The provided clarithromycin label states that concomitant administration with lovastatin is contraindicated and describes an increased risk of myopathy, including rhabdomyolysis. The available label is not a trial protocol, so trial eligibility cannot be determined from it. A trial protocol and additional patient information are required.",
+    "reference_source": "20231102_b98b02bb-2609-49a0-b29f-e5911aa0cbc1.pdf, section 4.5, chunk 45"
+  },
+  {
+    "id": "clarithromycin-warfarin",
+    "condition": "Non-Small Cell Lung Cancer",
+    "medications": ["Clarithromycin", "Warfarin"],
+    "reference": "The provided clarithromycin label reports a risk of serious hemorrhage and significant elevations in INR and prothrombin time when clarithromycin is co-administered with warfarin. The available label is not a trial protocol, so trial eligibility cannot be determined from it. A trial protocol and additional patient information are required.",
+    "reference_source": "20231102_b98b02bb-2609-49a0-b29f-e5911aa0cbc1.pdf, section 5.4, chunk 54"
+  }
+]

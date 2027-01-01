@@ -1,0 +1,19 @@
+# Streamlit dashboard and ADK agent
+streamlit==1.57.0
+streamlit-agraph==0.0.45
+requests==2.34.2
+python-dotenv==1.2.5
+google-adk==2.11.0
+google-genai==2.33.0
+pydantic==2.14.4
+
+# Neo4j GraphRAG and OpenAI integrations
+neo4j==6.4.1
+neo4j-graphrag[openai]==1.24.0
+
+# Document parsing and graph ingestion
+docling==2.159.2
+langchain-core==1.7.7
+langchain-openai==1.7.4
+langchain-experimental==0.4.2
+langchain-neo4j==0.11.0

@@ -1,0 +1,21 @@
+@'
+.env
+.env.*
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.vscode/
+.pytest_cache/
+.cache/
+data/
+screenshot/
+evals/ragas_results_*.json
+Neo4j-*-Created-*.txt
+generated_data/
+outputs/
+storage/
+.DS_Store
+Thumbs.db
+'@ | Set-Content -Encoding utf8 .gitignore
